@@ -860,6 +860,15 @@ Reason: {2}</value>
   <data name="PX1102Title" xml:space="preserve">
     <value>The name of the additional delegate parameter for calling the base method of the PXOverride method breaks Acumatica naming conventions </value>
   </data>
+  <data name="PX1104Fix" xml:space="preserve">
+    <value>Use the declared BQL field as the type argument</value>
+  </data>
+  <data name="PX1104Title" xml:space="preserve">
+    <value>The type argument in the base type of a BQL field must be the BQL field itself</value>
+  </data>
+  <data name="PX1104TitleFormat" xml:space="preserve">
+    <value>The base type of the "{0}" BQL field has the "{1}" BQL field as the type argument. The type argument must be the "{0}" BQL field itself.</value>
+  </data>
   <data name="PX1110Fix" xml:space="preserve">
     <value>Add the missing "NoteID" field to the DAC</value>
   </data>

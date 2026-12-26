@@ -4,6 +4,7 @@ using System.Linq;
 
 using Acuminator.Analyzers.StaticAnalysis.AnalyzersAggregator;
 using Acuminator.Analyzers.StaticAnalysis.AutoNumberAttribute;
+using Acuminator.Analyzers.StaticAnalysis.BqlFieldWithIncorrectTypeArgument;
 using Acuminator.Analyzers.StaticAnalysis.DacExtensionDefaultAttribute;
 using Acuminator.Analyzers.StaticAnalysis.DacFieldAndReferencedFieldMismatch;
 using Acuminator.Analyzers.StaticAnalysis.DacKeyFieldDeclaration;
@@ -67,7 +68,8 @@ namespace Acuminator.Analyzers.StaticAnalysis.Dac
 			new PXGraphUsageInDacAnalyzer(),
 			new NoIsActiveMethodForExtensionAnalyzer(),
 			new PXGraphCreationInGraphInWrongPlacesDacAnalyzer(),
-			new DacFieldAndReferencedFieldMismatchAnalyzer())
+			new DacFieldAndReferencedFieldMismatchAnalyzer(),
+			new BqlFieldWithIncorrectTypeArgumentAnalyzer())
 		{
 		}
 

@@ -2268,6 +2268,33 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Use the declared BQL field as the type argument.
+        /// </summary>
+        public static string PX1104Fix {
+            get {
+                return ResourceManager.GetString("PX1104Fix", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The type argument in the base type of a BQL field must be the BQL field itself.
+        /// </summary>
+        public static string PX1104Title {
+            get {
+                return ResourceManager.GetString("PX1104Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The base type of the &quot;{0}&quot; BQL field has the &quot;{1}&quot; BQL field as the type argument. The type argument must be the &quot;{0}&quot; BQL field itself..
+        /// </summary>
+        public static string PX1104TitleFormat {
+            get {
+                return ResourceManager.GetString("PX1104TitleFormat", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Add the missing &quot;NoteID&quot; field to the DAC.
         /// </summary>
         public static string PX1110Fix {

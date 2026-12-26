@@ -1087,6 +1087,15 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to BqlFieldWithIncorrectTypeArgument.
+        /// </summary>
+        public static string PX1104 {
+            get {
+                return ResourceManager.GetString("PX1104", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to MissingNoteIdFieldInDacWithLocalizableFieldValues.
         /// </summary>
         public static string PX1110 {
