@@ -459,6 +459,9 @@
   <data name="PX1102" xml:space="preserve">
     <value>PXOverrideInvalidNameOfDelegateParameter</value>
   </data>
+  <data name="PX1103" xml:space="preserve">
+    <value>CacheUpdateInFieldUpdatedEventHandler</value>
+  </data>
   <data name="PX1110" xml:space="preserve">
     <value>MissingNoteIdFieldInDacWithLocalizableFieldValues</value>
   </data>

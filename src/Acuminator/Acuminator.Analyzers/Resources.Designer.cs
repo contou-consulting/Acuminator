@@ -2268,6 +2268,15 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The Update method of the event's own cache should not be called in the FieldUpdated event handler. The call can raise the FieldUpdated event again and cause a stack overflow..
+        /// </summary>
+        public static string PX1103Title {
+            get {
+                return ResourceManager.GetString("PX1103Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Add the missing &quot;NoteID&quot; field to the DAC.
         /// </summary>
         public static string PX1110Fix {

@@ -860,6 +860,9 @@ Reason: {2}</value>
   <data name="PX1102Title" xml:space="preserve">
     <value>The name of the additional delegate parameter for calling the base method of the PXOverride method breaks Acumatica naming conventions </value>
   </data>
+  <data name="PX1103Title" xml:space="preserve">
+    <value>The Update method of the event's own cache should not be called in the FieldUpdated event handler. The call can raise the FieldUpdated event again and cause a stack overflow.</value>
+  </data>
   <data name="PX1110Fix" xml:space="preserve">
     <value>Add the missing "NoteID" field to the DAC</value>
   </data>

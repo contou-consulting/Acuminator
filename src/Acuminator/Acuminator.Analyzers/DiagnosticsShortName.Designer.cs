@@ -1087,6 +1087,15 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to CacheUpdateInFieldUpdatedEventHandler.
+        /// </summary>
+        public static string PX1103 {
+            get {
+                return ResourceManager.GetString("PX1103", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to MissingNoteIdFieldInDacWithLocalizableFieldValues.
         /// </summary>
         public static string PX1110 {

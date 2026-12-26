@@ -42,6 +42,7 @@ namespace Acuminator.Analyzers.StaticAnalysis.EventHandlers
 			new DatabaseQueriesInRowSelectingAnalyzer(),
 			new SavingChangesInEventHandlersAnalyzer(),
 			new ChangesInPXCacheInEventHandlersAnalyzer(),
+			new CacheUpdateInFieldUpdatedEventHandlerAnalyzer(),
 			new PXGraphCreateInstanceInEventHandlersAnalyzer(),
 			new LongOperationInEventHandlersAnalyzer(),
 			new RowChangesInEventHandlersAnalyzer(),
