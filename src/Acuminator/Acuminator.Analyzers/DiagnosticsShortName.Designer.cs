@@ -1087,6 +1087,15 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to NonStringConstantInLocalizableClass.
+        /// </summary>
+        public static string PX1105 {
+            get {
+                return ResourceManager.GetString("PX1105", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to MissingNoteIdFieldInDacWithLocalizableFieldValues.
         /// </summary>
         public static string PX1110 {

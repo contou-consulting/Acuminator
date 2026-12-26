@@ -2268,6 +2268,15 @@ namespace Acuminator.Analyzers {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Classes with the PXLocalizable attribute must not declare public constants of non-string types.
+        /// </summary>
+        public static string PX1105Title {
+            get {
+                return ResourceManager.GetString("PX1105Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Add the missing &quot;NoteID&quot; field to the DAC.
         /// </summary>
         public static string PX1110Fix {
